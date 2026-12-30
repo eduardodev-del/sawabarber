@@ -1,0 +1,199 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Sawa Barbearia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cinzel:wght@600;700&family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap">
+<link rel="stylesheet" href="style.css">
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#topo" aria-label="Sawa Barbearia, início"><b>SAWA</b><span>Barbearia</span></a>
+    <nav aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#espaco">O espaço</a>
+      <a href="#clube">Clube</a>
+      <a href="#local">Horários</a>
+    </nav>
+    <a class="btn" href="#agendar">Agendar</a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="status label" id="status"><i></i><span id="status-text">Barbearia · Discos · Navalha</span></p>
+        <h1>Corte, barba e um bom disco <em>rodando.</em></h1>
+        <p class="lead">A Sawa é uma barbearia com tempo para fazer o trabalho direito. Escolha o serviço, marque o horário e chegue com calma.</p>
+        <div class="cta">
+          <a class="btn" href="#agendar">Agendar horário</a>
+          <a class="btn ghost" href="#servicos">Ver repertório</a>
+        </div>
+      </div>
+      <div class="stage" aria-hidden="false">
+        <div class="record" role="img" aria-label="Disco de vinil com o selo da Sawa Barbearia">
+          <div class="disc"><b>SAWA</b><span>Barbearia</span></div>
+        </div>
+        <figure class="sleeve">
+          <img src="img/sawa2.jpg" alt="Parede laranja com discos de vinil e porta-copos, sofá de couro e cactos na Sawa Barbearia" width="573" height="1020">
+          <figcaption>Sawa Barbearia · Lado A</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true"><div class="run" id="run"></div></div>
+
+  <section class="band" id="servicos">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Repertório</p>
+        <h2>Escolha as faixas. A gente toca.</h2>
+        <p>Toque em “Adicionar” nos serviços que quer fazer. O total e o tempo aparecem no agendamento logo abaixo.</p>
+      </div>
+      <div class="sides">
+        <div>
+          <div class="side-title"><span class="badge">A</span><h3>Lado A<small>Cabelo</small></h3></div>
+          <div id="side-a"></div>
+        </div>
+        <div>
+          <div class="side-title"><span class="badge">B</span><h3>Lado B<small>Barba e acabamento</small></h3></div>
+          <div id="side-b"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="espaco">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">O espaço</p>
+        <h2>Vinil na parede, couro preto e cadeira esperando.</h2>
+        <p>Um lugar para ficar um pouco além do tempo do corte.</p>
+      </div>
+      <div class="gallery">
+        <figure class="big">
+          <img src="img/sawa3.jpg" alt="Três cadeiras com capas pretas da Sawa, bancada de produtos e parede vermelha com discos" style="object-position: 50% 60%" loading="lazy" width="573" height="1020">
+          <figcaption>As cadeiras</figcaption>
+        </figure>
+        <figure>
+          <img src="img/sawa.jpg" alt="Cartão da Sawa Barbearia diante de uma parede com discos de vinil e uma guitarra laranja" style="object-position: 50% 52%" loading="lazy" width="573" height="1020">
+          <figcaption>Cartão e guitarra</figcaption>
+        </figure>
+        <figure>
+          <img src="img/sawa2.jpg" alt="Sofá de couro verde sob uma parede laranja cheia de discos" style="object-position: 50% 45%" loading="lazy" width="573" height="1020">
+          <figcaption>Sala de espera</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="clube">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Clube Sawa</p>
+        <h2>Mensalidade para quem não quer pensar no próximo corte.</h2>
+        <p>Pague uma vez por mês e tenha o corte e a barba garantidos, com desconto sobre o preço avulso.</p>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Clube Corte</h3>
+          <p class="price">R$ 80<small>/ mês</small></p>
+          <ul><li>2 cortes por mês</li><li>Prioridade na agenda</li></ul>
+          <p class="save">Economia de R$ 10 por mês</p>
+          <a class="btn" href="#" data-plan="Clube Corte" target="_blank" rel="noopener">Quero entrar</a>
+        </div>
+        <div class="plan main">
+          <h3>Clube Completo</h3>
+          <p class="price">R$ 140<small>/ mês</small></p>
+          <ul><li>2 cortes e 2 barbas por mês</li><li>Prioridade na agenda</li></ul>
+          <p class="save">Economia de R$ 20 por mês</p>
+          <a class="btn" href="#" data-plan="Clube Completo" target="_blank" rel="noopener">Quero entrar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="agendar">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Agendar</p>
+        <h2>Escolha o dia e o horário. O pedido vai pronto.</h2>
+        <p>Você monta o pedido aqui e envia a mensagem para a barbearia confirmar.</p>
+      </div>
+      <div class="book">
+        <div>
+          <div class="field">
+            <span class="label">Serviços</span>
+            <div class="chips" id="svc-chips"></div>
+          </div>
+
+          <div class="field">
+            <span class="label">Barbeiro</span>
+            <div class="chips" id="barber-chips"></div>
+          </div>
+
+          <div class="field">
+            <span class="label">Dia</span>
+            <div class="chips" id="day-chips"></div>
+          </div>
+          <div class="field">
+            <span class="label">Horário</span>
+            <div class="chips" id="time-chips"></div>
+          </div>
+          <div class="field">
+            <label class="label" for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="given-name" placeholder="Como podemos te chamar?">
+          </div>
+        </div>
+        <aside class="ticket" aria-live="polite">
+          <span class="label">Seu pedido</span>
+          <ul id="t-list"></ul>
+          <div class="sum"><span id="t-dur">0 min</span><b id="t-total">R$ 0</b></div>
+          <p class="when" id="t-when">Escolha dia e horário</p>
+          <p class="msg" id="msg"></p>
+          <a class="btn" id="send" href="#" target="_blank" rel="noopener">Enviar pedido</a>
+          <button class="btn ghost" id="copy" type="button">Copiar mensagem</button>
+          <p class="note" id="send-note"></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="local">
+    <div class="wrap place">
+      <div>
+        <div class="head" style="margin-bottom: 24px">
+          <p class="label">Horários e contato</p>
+          <h2>Passe na Sawa.</h2>
+        </div>
+        <ul class="hours" id="hours"></ul>
+        <dl class="contact">
+          <div><dt>Endereço</dt><dd id="c-addr"></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5555428802198" target="_blank" id="c-phone"></a></dd></div>
+          <div><dt>Instagram</dt><dd><a id="c-ig" href="#" target="_blank" rel="noopener"></a></dd></div>
+        </dl>
+      </div>
+      <div class="card" aria-hidden="true">
+        <div class="in">
+          <img src="./img/logo-sawa.jpg">     
+          <span class="at" id="c-handle"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="mark" href="#topo"><b>SAWA</b><span>Barbearia</span></a>
+    <span id="f-ig"></span>
+    <span>© 2026 Sawa Barbearia</span>
+  </div>
+</footer>
+
+<a class="float" id="float" href="#" target="_blank" rel="noopener" aria-label="Chamar a Sawa">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg>
+  Chamar
+</a>
+<script src="script.js"></script>
+</body></html>
