@@ -38,7 +38,7 @@ function waLink(text) {
 
 /* faixa de texto */
 (function () {
-  const items = ["Corte", "Barba", "Navalha", "Toalha quente", "Pezinho", "Sobrancelha", "Pigmentação", "Vinil"];
+  const items = ["Corte", "Barba", "Navalha", "Toalha quente", "Pezinho", "Sobrancelha", "Pigmentação", ];
   const html = items.map(t => "<span>" + t + "</span>").join("");
   $("#run").innerHTML = html + html;
 })();
