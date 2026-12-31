@@ -134,10 +134,10 @@ $("#nome").addEventListener("input", renderTicket);
 function currentMessage() {
   const list = SERVICES.filter(s => state.sel.has(s.id)).map(s => s.name);
   const nome = $("#nome").value.trim();
-  let txt = "Olá, Sawa! Quero agendar";
+  const barbeiro = (state.barber && state.barber !== "qualquer") ? barberName() : null;
+  let txt = barbeiro ? "Olá, " + barbeiro + "!" : "Olá!";
+  txt += " Quero agendar";
   txt += list.length ? ": " + list.join(" + ") : " um horário";
-      if (state.barber === "qualquer") txt += " (sem preferência de barbeiro)";
-  else if (barberName()) txt += " com " + barberName();
   if (state.day !== null && state.time !== null) txt += ", " + dayFull(days[state.day]) + " às " + hhmm(state.time);
   txt += ".";
   if (nome) txt += " Meu nome é " + nome + ".";
@@ -197,7 +197,7 @@ $("#c-ig").textContent = "@" + CONFIG.instagram;
 $("#c-ig").href = "https://www.instagram.com/" + CONFIG.instagram + "/";
 $("#c-handle").textContent = "@" + CONFIG.instagram;
 $("#f-ig").textContent = "@" + CONFIG.instagram;
-$("#float").href = waLink("Olá, Sawa! Quero agendar um horário.");
-document.querySelectorAll("[data-plan]").forEach(a => { a.href = waLink("Olá, Sawa! Tenho interesse no " + a.dataset.plan + "."); });
+$("#float").href = waLink("Olá! Quero agendar um horário.");
+document.querySelectorAll("[data-plan]").forEach(a => { a.href = waLink("Olá! Tenho interesse no " + a.dataset.plan + "."); });
 
 renderTracks(); renderSvcChips(); renderBarbers(); renderDays(); renderTimes(); renderTicket(); renderHours();
